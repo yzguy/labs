@@ -1,0 +1,35 @@
+name: service-provider
+prefix: ""  # containers are named after the nodes (p1, pe1, ...)
+
+topology:
+  defaults:
+    kind: juniper_vjunosevolved
+    image: vrnetlab/juniper_vjunosevolved:26.2R1-S2.4-EVO  # 24.4R2-S1.3 is also available locally
+    startup-config: ../shared/junos/common.cfg  # LLDP + SSH key, used at deploy
+
+  nodes:
+    # Provider (core) routers
+    p1: {}   # lo0: 10.255.0.1/32
+    p2: {}   # lo0: 10.255.0.2/32
+
+    # Provider Edge routers
+    pe1: {}  # lo0: 10.255.0.11/32
+    pe2: {}  # lo0: 10.255.0.12/32
+    pe3: {}  # lo0: 10.255.0.13/32
+    pe4: {}  # lo0: 10.255.0.14/32
+
+  links:
+    # Core link (et-0/0/0 is the first data port, eth1 inside the container)
+    - endpoints: ["p1:et-0/0/0", "p2:et-0/0/0"]   # 10.10.0.0/31
+
+    # PE to P1 links (PE et-0/0/0 -> P1 et-0/0/1..et-0/0/4)
+    - endpoints: ["p1:et-0/0/1", "pe1:et-0/0/0"]  # 10.10.1.0/31
+    - endpoints: ["p1:et-0/0/2", "pe2:et-0/0/0"]  # 10.10.1.2/31
+    - endpoints: ["p1:et-0/0/3", "pe3:et-0/0/0"]  # 10.10.1.4/31
+    - endpoints: ["p1:et-0/0/4", "pe4:et-0/0/0"]  # 10.10.1.6/31
+
+    # PE to P2 links (PE et-0/0/1 -> P2 et-0/0/1..et-0/0/4)
+    - endpoints: ["p2:et-0/0/1", "pe1:et-0/0/1"]  # 10.10.2.0/31
+    - endpoints: ["p2:et-0/0/2", "pe2:et-0/0/1"]  # 10.10.2.2/31
+    - endpoints: ["p2:et-0/0/3", "pe3:et-0/0/1"]  # 10.10.2.4/31
+    - endpoints: ["p2:et-0/0/4", "pe4:et-0/0/1"]  # 10.10.2.6/31

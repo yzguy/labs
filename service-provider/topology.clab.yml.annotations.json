@@ -1,0 +1,154 @@
+{
+  "freeTextAnnotations": [
+    {
+      "id": "freeText_1798336287273",
+      "text": "lo0 10.255.0.1/32",
+      "position": {
+        "x": 362,
+        "y": 572.4877328605724
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1798336296981",
+      "text": "lo0 10.255.0.2/32",
+      "position": {
+        "x": 372,
+        "y": 163
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1798336308769",
+      "text": "lo0 10.255.0.11/32",
+      "position": {
+        "x": -2,
+        "y": 565.5
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1798336340980",
+      "text": "lo0 10.255.0.12/32",
+      "position": {
+        "x": -2,
+        "y": 163
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1798336349160",
+      "text": "lo0 10.255.0.13/32",
+      "position": {
+        "x": 718,
+        "y": 565.5
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1798336369763",
+      "text": "lo0 10.255.0.14/32",
+      "position": {
+        "x": 738,
+        "y": 163
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    }
+  ],
+  "freeShapeAnnotations": [],
+  "trafficRateAnnotations": [],
+  "scriptButtonAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "p1",
+      "interfacePattern": "et-0/0/{n:0}",
+      "position": {
+        "x": 410,
+        "y": 508.5
+      }
+    },
+    {
+      "id": "p2",
+      "interfacePattern": "et-0/0/{n:0}",
+      "position": {
+        "x": 410,
+        "y": 228.5
+      }
+    },
+    {
+      "id": "pe1",
+      "interfacePattern": "et-0/0/{n:0}",
+      "position": {
+        "x": 40,
+        "y": 508.5
+      }
+    },
+    {
+      "id": "pe2",
+      "interfacePattern": "et-0/0/{n:0}",
+      "position": {
+        "x": 40,
+        "y": 228.5
+      }
+    },
+    {
+      "id": "pe3",
+      "interfacePattern": "et-0/0/{n:0}",
+      "position": {
+        "x": 780,
+        "y": 508.5
+      }
+    },
+    {
+      "id": "pe4",
+      "interfacePattern": "et-0/0/{n:0}",
+      "position": {
+        "x": 780,
+        "y": 228.5
+      }
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {
+    "nodeStyle": "boxed"
+  }
+}
