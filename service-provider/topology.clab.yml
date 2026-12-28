@@ -5,7 +5,7 @@ topology:
   defaults:
     kind: juniper_vjunosevolved
     image: vrnetlab/juniper_vjunosevolved:26.2R1-S2.4-EVO  # 24.4R2-S1.3 is also available locally
-    startup-config: ../shared/junos/common.cfg  # LLDP + SSH key, used at deploy
+    startup-config: configs/__clabNodeName__.cfg  # saved router configs, used at deploy
 
   nodes:
     # Provider (core) routers

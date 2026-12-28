@@ -2,7 +2,7 @@
   "freeTextAnnotations": [
     {
       "id": "freeText_1798336287273",
-      "text": "lo0 10.255.0.1/32",
+      "text": "lo0 10.255.0.1/32\nlo0 fd00::1/128",
       "position": {
         "x": 362,
         "y": 572.4877328605724
@@ -17,7 +17,7 @@
     },
     {
       "id": "freeText_1798336296981",
-      "text": "lo0 10.255.0.2/32",
+      "text": "lo0 10.255.0.2/32\nlo0 fd00::2/128",
       "position": {
         "x": 372,
         "y": 163
@@ -32,7 +32,7 @@
     },
     {
       "id": "freeText_1798336308769",
-      "text": "lo0 10.255.0.11/32",
+      "text": "lo0 10.255.0.11/32\nlo0 fd00::11/128",
       "position": {
         "x": -2,
         "y": 565.5
@@ -47,7 +47,7 @@
     },
     {
       "id": "freeText_1798336340980",
-      "text": "lo0 10.255.0.12/32",
+      "text": "lo0 10.255.0.12/32\nlo0 fd00::12/128",
       "position": {
         "x": -2,
         "y": 163
@@ -62,7 +62,7 @@
     },
     {
       "id": "freeText_1798336349160",
-      "text": "lo0 10.255.0.13/32",
+      "text": "lo0 10.255.0.13/32\nlo0 fd00::13/128",
       "position": {
         "x": 718,
         "y": 565.5
@@ -77,12 +77,162 @@
     },
     {
       "id": "freeText_1798336369763",
-      "text": "lo0 10.255.0.14/32",
+      "text": "lo0 10.255.0.14/32\nlo0 fd00::14/128",
       "position": {
         "x": 738,
         "y": 163
       },
       "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link0",
+      "text": "10.10.0.0/31\nfd00:12::/127",
+      "position": {
+        "x": 392,
+        "y": 374
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link1",
+      "text": "10.10.1.0/31\nfd00:1::/127",
+      "position": {
+        "x": 207,
+        "y": 514
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link2",
+      "text": "10.10.1.2/31\nfd00:1::2/127",
+      "position": {
+        "x": 122,
+        "y": 310
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link3",
+      "text": "10.10.1.4/31\nfd00:1::4/127",
+      "position": {
+        "x": 577,
+        "y": 514
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link4",
+      "text": "10.10.1.6/31\nfd00:1::6/127",
+      "position": {
+        "x": 662,
+        "y": 310
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link5",
+      "text": "10.10.2.0/31\nfd00:2::/127",
+      "position": {
+        "x": 122,
+        "y": 439
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link6",
+      "text": "10.10.2.2/31\nfd00:2::2/127",
+      "position": {
+        "x": 207,
+        "y": 234
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link7",
+      "text": "10.10.2.4/31\nfd00:2::4/127",
+      "position": {
+        "x": 662,
+        "y": 439
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_link8",
+      "text": "10.10.2.6/31\nfd00:2::6/127",
+      "position": {
+        "x": 577,
+        "y": 234
+      },
+      "fontSize": 11,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "center",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_legend",
+      "text": "Links: the P router takes the first address (p1 on p1-p2), the far end the next",
+      "position": {
+        "x": 180,
+        "y": 640
+      },
+      "fontSize": 12,
       "fontColor": "#bbbebf",
       "fontWeight": "normal",
       "fontStyle": "normal",
